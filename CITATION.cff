@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "Cite TwinContext Vault & SIP-1 specs."
+type: software
+title: "TwinContext Vault: Zero-Egress Atlassian MCP & NIST FF1 Shield"
+version: "2.3.0"
+date-released: "2026-12-06"
+license: Apache-2.0
+repository-code: "https://github.com/Shuliak11/twincontext-vault-mcp"
+url: "https://shuliak.dev/docs"
+authors:
+  - family-names: Shuliak
+    given-names: Dmitrii
+    orcid: "https://orcid.org/0009-0005-1272-0368"
+    affiliation: SHULIAK CORP
+references:
+  - type: report
+    title: "Shuliak Isolation Protocol (SIP-1): Stateless Checksum-Invariant FF1 Pseudonymization"
+    doi: "10.5281/zenodo.24159380"
+    year: 2026
+  - type: report
+    title: "SIP-1 v3.1.0: Domain-Separated FF1 Bijections, Prospective IFC & Crypto-Shredding"
+    doi: "10.5281/zenodo.24650238"
+    year: 2026
+  - type: data
+    title: "SHULIAK Adversarial MCP & Checksum Corpus 2026"
+    doi: "10.5281/zenodo.24650247"
+    year: 2026
+  - type: data
+    title: "SHULIAK 2026 Empirical Security & Zero-Exec AST Telemetry of Top-85 npm MCP Servers"
+    doi: "10.5281/zenodo.24665672"
+    year: 2026
+  - type: standard
+    title: "IETF draft-shuliak-sip-zero-egress-01"
+    url: "https://datatracker.ietf.org/doc/html/draft-shuliak-sip-zero-egress-01"
+    year: 2026
